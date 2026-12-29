@@ -11,7 +11,7 @@
 	<groupId>com.uce</groupId>
 	<artifactId>voxdefensa-core</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
+	<name>voxdefensa-core</name>
 	<description/>
 	<url/>
 	<licenses>
@@ -27,6 +27,7 @@
 		<url/>
 	</scm>
 	<properties>
+                <start-class>com.uce.voxdefensa.core.VoxdefensaCoreApplication</start-class>
 		<java.version>17</java.version>
 	</properties>
 	<dependencies>
